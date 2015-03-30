@@ -1,9 +1,6 @@
 #RNNこれくしょん~RNNこれ~
 
 **RNN-colle**はRNN (Recurrent Neural Networks)を用いた機械学習ライブラリです。GPUによる高速化も可能。Reservoir ComputingやDeep LSTMといった最先端のRNNモデルで学習を行ったり、オリジナルのRNNを定義するのも簡単にできます。
-ライセンス：apache
-行列計算, GPUにmshadowを使用
-jsonのパースにpicojsonを使用
 
 ### 特徴
 - **最新のRNNモデルを実装** - Reservoir computing, LSTM, ...
