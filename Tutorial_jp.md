@@ -5,8 +5,6 @@
 行列計算, GPUにmshadowを使用
 jsonのパースにpicojsonを使用
 
-[TOC]
-
 ### 特徴
 - **最新のRNNモデルを実装** - Reservoir computing, LSTM, ...
 - **mshadowベースの実装** - CPU/GPUの切り替えが容易に可能
