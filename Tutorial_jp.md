@@ -210,6 +210,7 @@ Nodeはニューロン集団を表す。集団内のニューロンの出力を�
  - dx_batch_cpu - ニューロンの誤差。Back propagation用。
  - dx_batch_gpu - ニューロンの誤差のGPUへのコピー
  - x_all - 入力データ全体
+
 入力Nodeでは、まずx_allからx_batch_cpuに一部のデータがコピーされ、x_batch_gpuにさらにコピーされ、forward, backwardの後にdx_batch_gpuに値が入り、updateでそれが使われる。
 - Layer
 - Network
