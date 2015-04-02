@@ -234,7 +234,8 @@ Reservoir Computingは再帰結合の行列をランダム行列で初期化し�
 - Neural Turing Machine
 - Q-Learning
 
-### Contributors
+---
+オリジナル版はここで作られました
 - [@mattya1089][1]
 - [Dwango AI Lab.][2]
 - [Kaneko lab. @ the University of Tokyo][3]
