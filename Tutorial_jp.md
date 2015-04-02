@@ -204,6 +204,13 @@ Reservoir Computingは再帰結合の行列をランダム行列で初期化し�
 
 ### プログラムの構成
 - Node
+Nodeはニューロン集団を表す。集団内のニューロンの出力を格納するとともに、入力Nodeでは入力データそのものも保持する。
+ - x_batch_cpu - ニューロンの出力。[時間][バッチ][データ]の3次元。
+ - x_batch_gpu - ニューロンの出力のGPU側へのコピー
+ - dx_batch_cpu - ニューロンの誤差。Back propagation用。
+ - dx_batch_gpu - ニューロンの誤差のGPUへのコピー
+ - x_all - 入力データ全体
+入力Nodeでは、まずx_allからx_batch_cpuに一部のデータがコピーされ、x_batch_gpuにさらにコピーされ、forward, backwardの後にdx_batch_gpuに値が入り、updateでそれが使われる。
 - Layer
 - Network
 - Main
